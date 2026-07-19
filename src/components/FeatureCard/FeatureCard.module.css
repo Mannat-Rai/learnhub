@@ -1,0 +1,27 @@
+.card {
+  background-color: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--spacing-md);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.icon {
+  font-size: 2rem;
+  margin-bottom: var(--spacing-xs);
+}
+
+.title {
+  font-size: 1.1rem;
+  margin-bottom: var(--spacing-xs);
+}
+
+.description {
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+}

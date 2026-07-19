@@ -1,0 +1,49 @@
+.section {
+  padding: var(--spacing-xl) var(--spacing-md);
+}
+
+.sectionHeading {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: var(--spacing-lg);
+}
+
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-md);
+}
+
+.benefits {
+  padding: var(--spacing-xl) var(--spacing-md);
+  background-color: var(--color-bg-alt);
+  border-radius: var(--radius);
+}
+
+.benefitsText {
+  max-width: 650px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.benefitsDescription {
+  color: var(--color-text-light);
+  margin-bottom: var(--spacing-sm);
+}
+
+.benefitsLink {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+@media (max-width: 992px) {
+  .featureGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .featureGrid {
+    grid-template-columns: 1fr;
+  }
+}

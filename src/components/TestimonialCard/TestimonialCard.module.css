@@ -1,0 +1,20 @@
+.card {
+  background-color: var(--color-bg-alt);
+  border-radius: var(--radius);
+  padding: var(--spacing-md);
+}
+
+.feedback {
+  color: var(--color-text-light);
+  font-size: 0.95rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.name {
+  font-size: 1rem;
+}
+
+.role {
+  color: var(--color-text-light);
+  font-size: 0.85rem;
+}

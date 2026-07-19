@@ -1,0 +1,93 @@
+.intro {
+  padding: var(--spacing-xl) 0 var(--spacing-md);
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.heading {
+  font-size: 2rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.description {
+  color: var(--color-text-light);
+}
+
+.mvSection {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg) 0;
+}
+
+.mvCard {
+  background-color: var(--color-bg-alt);
+  border-radius: var(--radius);
+  padding: var(--spacing-md);
+}
+
+.mvHeading {
+  font-size: 1.2rem;
+  margin-bottom: var(--spacing-xs);
+  color: var(--color-primary);
+}
+
+.mvText {
+  color: var(--color-text-light);
+  font-size: 0.95rem;
+}
+
+.section {
+  padding: var(--spacing-lg) 0;
+}
+
+.sectionHeading {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: var(--spacing-lg);
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-md);
+}
+
+.timeline {
+  max-width: 650px;
+  margin: 0 auto;
+  border-left: 3px solid var(--color-primary);
+  padding-left: var(--spacing-md);
+}
+
+.timelineItem {
+  margin-bottom: var(--spacing-md);
+}
+
+.timelineYear {
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 4px;
+}
+
+.timelineEvent {
+  color: var(--color-text-light);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 992px) {
+  .teamGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .mvSection {
+    grid-template-columns: 1fr;
+  }
+
+  .teamGrid {
+    grid-template-columns: 1fr;
+  }
+}

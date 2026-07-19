@@ -1,0 +1,18 @@
+.successBox {
+  background-color: #e7f7ee;
+  border: 1px solid #a9e3c1;
+  border-radius: var(--radius);
+  padding: var(--spacing-md);
+  margin-top: var(--spacing-md);
+}
+
+.title {
+  color: #1e7a43;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.text {
+  color: #2f6a45;
+  font-size: 0.9rem;
+}

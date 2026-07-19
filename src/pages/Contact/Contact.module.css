@@ -1,0 +1,115 @@
+.contactPage {
+  padding: var(--spacing-xl) 0;
+  max-width: 600px;
+}
+
+.heading {
+  font-size: 2rem;
+  margin-bottom: var(--spacing-xs);
+}
+
+.description {
+  color: var(--color-text-light);
+  margin-bottom: var(--spacing-lg);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.formGroup label {
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.groupLabel {
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.radioGroup,
+.checkboxGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+}
+
+.radioLabel,
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 400;
+  font-size: 0.9rem;
+}
+
+.radioLabel input,
+.checkboxLabel input {
+  width: auto;
+}
+
+.error {
+  color: #d64545;
+  font-size: 0.85rem;
+}
+
+.buttonRow {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-xs);
+}
+
+.submitButton {
+  align-self: flex-start;
+  background-color: var(--color-primary);
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.submitButton:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.resetButton {
+  align-self: flex-start;
+  background-color: transparent;
+  color: var(--color-text-light);
+  border: 1px solid var(--color-border);
+  padding: 12px 28px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.resetButton:hover {
+  background-color: var(--color-bg-alt);
+  color: var(--color-text);
+}
